@@ -30,3 +30,5 @@ This procedure changes APFS driver loading. It cannot reset a password or decryp
 <img width="300" height="302" alt="mac-os-x-10-7-lion-features-the-all-new-filevault-2-removebg-preview" src="https://github.com/user-attachments/assets/0e3d27d7-6384-48f2-98bb-2c969b5657b1" />
 
 [Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#after-upgrading-to-macos-tahoe) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
