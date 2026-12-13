@@ -2,6 +2,8 @@
 
 This OpenCore case concerns the **FileVault unlock screen during startup**. First identify where the password prompt appears. If macOS has already loaded and the regular login window rejects the password, this example may not apply.
 
+The [upstream driver directory](https://github.com/acidanthera/OcBinaryData/tree/master/Drivers) and the [archived copy from this case](https://github.com/kaoskinkae/After-upgrading-to-macOS-Tahoe/releases/tag/v1.1) serve different purposes. Check the driver source and compatibility before testing.
+
 ## Prepare a recovery path
 
 Keep your FileVault recovery key available privately. Verify that Recovery works and that you can restore the original EFI from a bootable USB drive or another operating system. Avoid changing the only working boot configuration.
