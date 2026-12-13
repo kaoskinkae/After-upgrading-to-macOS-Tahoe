@@ -1,5 +1,9 @@
 # Password rejected after upgrading to macOS Tahoe
 
+> **Original work and credits**
+>
+> **mhaeuser** is credited for the workaround documented here. **Acidanthera** maintains [OcBinaryData](https://github.com/acidanthera/OcBinaryData/tree/master/Drivers), the upstream driver collection.
+
 This OpenCore case concerns the **FileVault unlock screen during startup**. First identify where the password prompt appears. If macOS has already loaded and the regular login window rejects the password, this example may not apply.
 
 The [upstream driver directory](https://github.com/acidanthera/OcBinaryData/tree/master/Drivers) and the [archived copy from this case](https://github.com/kaoskinkae/After-upgrading-to-macOS-Tahoe/releases/tag/v1.1) serve different purposes. Check the driver source and compatibility before testing.
@@ -25,4 +29,4 @@ This procedure changes APFS driver loading. It cannot reset a password or decryp
 
 <img width="300" height="302" alt="mac-os-x-10-7-lion-features-the-all-new-filevault-2-removebg-preview" src="https://github.com/user-attachments/assets/0e3d27d7-6384-48f2-98bb-2c969b5657b1" />
 
-Credit to **mhaeuser**.
+[Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#after-upgrading-to-macos-tahoe) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
